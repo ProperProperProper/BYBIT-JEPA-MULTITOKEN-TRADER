@@ -1,0 +1,31 @@
+# Rust build artifacts
+/app/target/
+target/
+**/*.rs.bk
+
+# Release artifacts & local runtime state
+/dist/
+/.mcp-state/
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.lock
+*.log
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# Secrets & local environment overrides
+.env
+.env.*
+*.pem
+*.key
+
+# Editor & OS junk
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~

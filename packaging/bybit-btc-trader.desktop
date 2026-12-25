@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=BYBIT-JEPA-MULTITOKEN-TRADER (Unified Multi-Token Bot)
+GenericName=Multi-Token Paper Trader, Backtester & Deep JEPA AI
+Comment=Unified multi-token paper trader, backtester & Deep JEPA AI hub (live orders disabled by default)
+Exec=/usr/bin/bybit-btc-trader
+Icon=utilities-terminal
+Terminal=true
+Categories=Finance;Office;
+Keywords=bybit;bitcoin;btc;trading;paper;backtest;
+StartupNotify=false

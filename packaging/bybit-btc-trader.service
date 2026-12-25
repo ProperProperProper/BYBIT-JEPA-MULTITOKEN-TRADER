@@ -1,0 +1,21 @@
+[Unit]
+Description=BYBIT-JEPA-MULTITOKEN-TRADER (Unified Multi-Token Bot — Paper, Backtester & Deep JEPA Hub)
+Documentation=https://github.com/bybit-btc-trader
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStartPre=/usr/bin/mkdir -p %h/.local/share/bybit-btc-trader
+WorkingDirectory=%h/.local/share/bybit-btc-trader
+Environment=XDG_STATE_HOME=%h/.local/share
+Environment=BYBIT_BTC_TRADER_STATE_DIR=%h/.local/share/bybit-btc-trader
+Environment=MALLOC_ARENA_MAX=2
+ExecStart=/usr/bin/bybit-btc-trader
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=default.target
