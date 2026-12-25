@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BYBIT-JEPA-MULTITOKEN-TRADER — Pure-Rust Multi-Token Crypto Trading, Backtesting &amp; Deep Neural JEPA Engine</title>
+  <meta name="description" content="High-performance pure-Rust multi-token crypto backtester, paper trader, and Deep Neural JEPA AI engine for Bybit perpetuals (BTC, ETH, SOL, SUI, LINK, BNB) with unified web hub and MCP server." />
+  <meta name="keywords" content="Bybit, Rust trading bot, JEPA, Deep Neural JEPA, crypto backtester, paper trading, algorithmic trading, BTCUSDT, ETHUSDT, SOLUSDT, SUIUSDT, LINKUSDT, BNBUSDT, MCP server, isolated margin" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://properproperproper.github.io/BYBIT-JEPA-MULTITOKEN-TRADER/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="BYBIT-JEPA-MULTITOKEN-TRADER — Pure-Rust Multi-Token Bybit &amp; Deep Neural JEPA Engine" />
+  <meta property="og:description" content="Single-process Rust trading engine with Bybit-exact 11x isolated margin, pure-Rust Deep Neural JEPA (backprop + AdamW + EMA + VICReg), 6-symbol paper trading, backtesting, unified web hub, and MCP server." />
+  <meta property="og:url" content="https://properproperproper.github.io/BYBIT-JEPA-MULTITOKEN-TRADER/" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="BYBIT-JEPA-MULTITOKEN-TRADER — Pure-Rust Multi-Token Bybit &amp; Deep Neural JEPA Engine" />
+  <meta name="twitter:description" content="Zero-dependency pure-Rust Deep Neural JEPA + 6-symbol Bybit backtester, paper trader, unified web hub &amp; MCP server." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "BYBIT-JEPA-MULTITOKEN-TRADER",
+    "applicationCategory": "FinanceApplication",
+    "operatingSystem": "Linux",
+    "softwareVersion": "0.1.1",
+    "url": "https://properproperproper.github.io/BYBIT-JEPA-MULTITOKEN-TRADER/",
+    "codeRepository": "https://github.com/ProperProperProper/BYBIT-JEPA-MULTITOKEN-TRADER",
+    "programmingLanguage": "Rust",
+    "description": "High-performance pure-Rust multi-token crypto backtester, paper trader, and Deep Neural JEPA AI engine for Bybit perpetuals."
+  }
+  </script>
+  <style>
+    :root { --bg:#0b0f17; --card:#121926; --border:#1f2a3d; --text:#e6edf7; --muted:#93a4be; --accent:#38bdf8; --green:#22c55e; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .wrap { max-width:980px; margin:0 auto; padding:48px 20px; }
+    h1 { font-size:clamp(1.8rem,4vw,2.7rem); margin:0 0 12px; letter-spacing:-0.02em; }
+    .badge { display:inline-block; padding:4px 10px; border-radius:999px; font-size:12px; font-weight:600; background:rgba(56,189,248,0.12); color:var(--accent); border:1px solid rgba(56,189,248,0.3); margin-right:6px; }
+    .lead { color:var(--muted); font-size:1.1rem; max-width:760px; }
+    .cta { display:flex; gap:12px; flex-wrap:wrap; margin:24px 0 36px; }
+    .btn { display:inline-block; padding:11px 18px; border-radius:10px; text-decoration:none; font-weight:600; font-size:14px; }
+    .btn-primary { background:var(--accent); color:#04131c; }
+    .btn-secondary { background:var(--card); color:var(--text); border:1px solid var(--border); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin:24px 0; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; }
+    .card h2 { font-size:1.05rem; margin:0 0 8px; color:var(--accent); }
+    .card p { margin:0; color:var(--muted); font-size:0.95rem; }
+    code { background:#182235; padding:2px 6px; border-radius:6px; font-size:0.9em; }
+    footer { margin-top:48px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:0.9rem; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div>
+      <span class="badge">Pure Rust</span>
+      <span class="badge">Deep Neural JEPA</span>
+      <span class="badge">6 Bybit Perpetuals</span>
+      <span class="badge">Live Mode: DISARMED</span>
+    </div>
+    <h1>BYBIT-JEPA-MULTITOKEN-TRADER</h1>
+    <p class="lead">
+      A high-performance, single-process Rust quantitative trading, backtesting, paper trading, and
+      zero-dependency <strong>Deep Neural JEPA</strong> engine for Bybit USDT perpetuals
+      (<code>BTCUSDT</code>, <code>ETHUSDT</code>, <code>SOLUSDT</code>, <code>SUIUSDT</code>, <code>LINKUSDT</code>, <code>BNBUSDT</code>)
+      with a unified web hub and MCP control plane.
+    </p>
+    <div class="cta">
+      <a class="btn btn-primary" href="https://github.com/ProperProperProper/BYBIT-JEPA-MULTITOKEN-TRADER">View on GitHub</a>
+      <a class="btn btn-secondary" href="https://github.com/sponsors/ProperProperProper">Sponsor on GitHub</a>
+      <a class="btn btn-secondary" href="https://github.com/ProperProperProper/BYBIT-JEPA-MULTITOKEN-TRADER/blob/main/SECURITY.md">Security Policy</a>
+    </div>
+    <section class="grid">
+      <article class="card">
+        <h2>Pure-Rust Deep Neural JEPA</h2>
+        <p>11 strictly causal 30m market features, 2-layer Residual MLP + LayerNorm + GELU Context Encoder, EMA Target Encoder (&tau;=0.996), Latent Predictor, analytical backprop + AdamW + VICReg, and automatic retraining per cycle.</p>
+      </article>
+      <article class="card">
+        <h2>Bybit-Exact 11x Isolated Margin</h2>
+        <p>Exact Tier-1 MMR (0.5%), Order Cost = IM + OpenFee + EstCloseFee, intra-bar wick liquidation, strict 5-day (240 scored) + 72h warmup (144) 30m window, and zero fake/synthetic runtime data.</p>
+      </article>
+      <article class="card">
+        <h2>Tightened Risk &amp; Entry Guards</h2>
+        <p>Hard trend gates, Weak Candle Guard (&ge;0.15% range, &ge;40% body, directional), Volume Guard (&ge;0.80&times; avg volume), JEPA Anomaly Guard, 95% max allocation, and 20% drawdown kill-switch.</p>
+      </article>
+      <article class="card">
+        <h2>Unified Single Hub &amp; MCP Server</h2>
+        <p>One native Linux binary hosting the Hub (<code>:8787</code>), 6 Paper Traders (<code>8790–8795</code>), and 6 Backtesters (<code>8800–8805</code>), plus a 9-tool workspace-bounded MCP server with Live Mode strictly DISARMED.</p>
+      </article>
+    </section>
+    <footer>
+      Built in Rust for Linux (<code>x86_64-unknown-linux-gnu</code>, <code>MALLOC_ARENA_MAX=2</code>, <code>malloc_trim(0)</code>). Live order execution is strictly disarmed by default.
+    </footer>
+  </main>
+</body>
+</html>
